@@ -11,4 +11,3 @@ def pythonic(n):
         print("* " * i)
 
 pythonic(n)
-

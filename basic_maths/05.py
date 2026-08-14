@@ -12,4 +12,3 @@ def largest_digit(num):
     return largest
 
 print(largest_digit(12417281123))
-

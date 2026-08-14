@@ -7,5 +7,3 @@ for outer in range(ord('A'), ord(ch) + 1):
 
 #ord() chr ko num mein convert krta hai 
 #chr() number ko char mein convert krta hai
-
-

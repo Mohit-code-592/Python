@@ -11,5 +11,3 @@ def pythonic_way(n):
         print("* " * i)
 
 pythonic_way(n)
-
-
