@@ -8,4 +8,3 @@ def sum_array(nums):
 
 nums = [1,2,3,4,5]
 print(sum_array(nums))
-
