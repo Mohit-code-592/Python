@@ -8,4 +8,4 @@ for outer in range(1, n + 1):
     for third_inner in range(outer, 0, -1):
         print(third_inner, end=" ")
     print()
-    
+

@@ -9,3 +9,15 @@ def rotate_array(arr, size):
 arr = [1,2,3,4,5,6]
 rotate_array(arr, 2)
 print(arr)
+
+def rotate(arr, k):
+    n = len(arr)
+
+    k = k % n
+
+    arr.reverse()
+    arr[:k] = reversed(arr[:k])
+    arr[k:] = reversed(arr[k:])
+
+rotate(arr, 3)
+print(arr)
